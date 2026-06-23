@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinha Três | Vinhos, Chocolates & Cafés — Joinville, SC</title>
+    <meta name="description" content="Vinha Três — Uma curadoria exclusiva de Vinhos Finos, Chocolates Artesanais e Cafés de Especialidade no coração de Joinville. Experiência sensorial única.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ── Navigation ────────────────────── -->
+    <nav class="nav" id="navbar">
+        <a href="#hero" class="nav-logo">
+            Vinha<span class="gold-dot"></span>Três
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#conceito" data-section="conceito">Conceito</a></li>
+            <li><a href="#curadoria" data-section="curadoria">Curadoria</a></li>
+            <li><a href="#boutique" data-section="boutique">Boutique</a></li>
+            <li><a href="#depoimentos" data-section="depoimentos">Depoimentos</a></li>
+            <li><a href="#contato" class="nav-cta" data-section="contato">Contato</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- ── Mobile Menu ────────────────────── -->
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#conceito" class="mobile-link">Conceito</a>
+        <a href="#curadoria" class="mobile-link">Curadoria</a>
+        <a href="#boutique" class="mobile-link">Boutique</a>
+        <a href="#depoimentos" class="mobile-link">Depoimentos</a>
+        <a href="#contato" class="mobile-cta mobile-link">Contato</a>
+    </div>
+
+    <!-- ── Hero Section ────────────────────── -->
+    <section class="hero" id="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <p class="hero-eyebrow">Joinville · Santa Catarina</p>
+            <h1>Onde o tempo <em>desacelera</em><br>e os sentidos <em>despertam</em>.</h1>
+            <p class="hero-subtitle">
+                Uma curadoria exclusiva de Vinhos Finos, Chocolates Artesanais e Cafés de Especialidade no coração de Joinville.
+            </p>
+            <a href="#conceito" class="btn-gold">Conheça a Experiência</a>
+        </div>
+        <div class="scroll-indicator" onclick="document.getElementById('conceito').scrollIntoView({behavior:'smooth'})">
+            <span>Descobrir</span>
+            <div class="line"></div>
+        </div>
+    </section>
+
+    <!-- ── About / Concept Section ────────────────────── -->
+    <section class="section about" id="conceito">
+        <div class="about-grid">
+            <div class="about-image-wrapper fade-in">
+                <div class="about-image-inner">
+                    <div class="icon-trio">
+                        <span>🍷</span>
+                        <span>🍫</span>
+                        <span>☕</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-text fade-in fade-in-delay-1">
+                <p class="section-label">O Conceito</p>
+                <h2>Um santuário para os amantes da gastronomia sensorial.</h2>
+                <p>
+                    A <strong>Vinha Três</strong> nasce da paixão por três pilares que transformam momentos comuns em memórias inesquecíveis: o vinho que aquece a alma, o chocolate que derrete na boca e o café que desperta os sentidos.
+                </p>
+                <p>
+                    Mais do que uma loja, somos um espaço de descoberta. Cada rótulo, cada barra de chocolate e cada grão de café foi selecionado com rigor — para oferecer a você não apenas um produto, mas uma experiência completa.
+                </p>
+                <div class="about-pillars">
+                    <span class="pillar-tag"><span class="pillar-dot"></span>Vinhos Selecionados</span>
+                    <span class="pillar-tag"><span class="pillar-dot"></span>Chocolates Gourmet</span>
+                    <span class="pillar-tag"><span class="pillar-dot"></span>Cafés Especiais</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Products / Curation Section ────────────────────── -->
+    <section class="section products" id="curadoria">
+        <div class="products-header fade-in">
+            <p class="section-label">Nossa Curadoria</p>
+            <h2 class="section-title">Três pilares, uma experiência.</h2>
+            <p class="section-subtitle" style="margin:0 auto;color:#6b5e5a;">
+                Descubra coleções cuidadosamente selecionadas para paladares exigentes.
+            </p>
+        </div>
+        <div class="products-grid">
+            <!-- Wine Card -->
+            <div class="product-card fade-in fade-in-delay-1">
+                <span class="product-icon">🍷</span>
+                <h3>Vinhos Selecionados</h3>
+                <p>
+                    Rótulos de classe mundial, variedades orgânicas e escolhas personalizadas pelo nosso sommelier. De tintos encorpados a brancos frescos, cada garrafa conta uma história.
+                </p>
+                <span class="highlight">Explorar Coleção</span>
+            </div>
+            <!-- Chocolate Card -->
+            <div class="product-card fade-in fade-in-delay-2">
+                <span class="product-icon">🍫</span>
+                <h3>Chocolates Gourmet</h3>
+                <p>
+                    Origem pura de cacau, trufas artesanais e combinações exclusivas. Trabalhamos com produtores que respeitam o grão desde a plantação até a barra.
+                </p>
+                <span class="highlight">Explorar Coleção</span>
+            </div>
+            <!-- Coffee Card -->
+            <div class="product-card fade-in fade-in-delay-3">
+                <span class="product-icon">☕</span>
+                <h3>Cafés Especiais</h3>
+                <p>
+                    Grãos de origem única, torra precisa e perfis aromáticos sensoriais. Para quem entende que um bom café é o início de tudo.
+                </p>
+                <span class="highlight">Explorar Coleção</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Boutique Experience Section ────────────────────── -->
+    <section class="section boutique" id="boutique">
+        <div class="boutique-grid">
+            <div class="boutique-info fade-in">
+                <p class="section-label">A Boutique</p>
+                <h2>Visite-nos em Joinville.</h2>
+                <p style="color:#5a4d48;font-weight:300;line-height:1.8;">
+                    Nossa loja física foi projetada para ser um refúgio de elegância e conforto. Paredes em tons profundos, iluminação suave e uma atmosfera que convida à permanência. Aqui, cada visita é uma nova descoberta.
+                </p>
+                <div class="address-block">
+                    <p class="street">Rua Tenente Antônio João, 1069</p>
+                    <p class="neighborhood">Bom Retiro · Joinville · SC</p>
+                    <p style="margin-top:0.5rem;font-size:0.85rem;color:#8a7a73;">CEP: 89222-130</p>
+                </div>
+                <div class="events-tags">
+                    <span class="event-tag">🍷 Degustações de Vinhos</span>
+                    <span class="event-tag">🍫 Harmonizações</span>
+                    <span class="event-tag">☕ Workshops de Café</span>
+                    <span class="event-tag">✨ Eventos Exclusivos</span>
+                </div>
+            </div>
+            <div class="boutique-map fade-in fade-in-delay-1">
+                <iframe
+                src="https://www.google.com/maps?q=Rua+Tenente+Antônio+João+1069+Bom+Retiro+Joinville+SC&output=embed"
+                title="Localização Vinha Três - Joinville"
+                loading="lazy"
+                allowfullscreen
+                referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+        </div>
+    </div>
+</section>
+
+<!-- ── Testimonials Section ────────────────────── -->
+<section class="section testimonials" id="depoimentos">
+    <div class="testimonials-header fade-in">
+        <p class="section-label">Depoimentos</p>
+        <h2 class="section-title">O que dizem os nossos clientes.</h2>
+    </div>
+    <div class="carousel-container fade-in fade-in-delay-1">
+        <div class="carousel-track" id="carouselTrack">
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p class="quote">"Um ambiente sofisticado e acolhedor. A seleção de vinhos é impecável — encontrei rótulos que nunca imaginei achar em Joinville. Voltarei muitas vezes!"</p>
+                <p class="author">Camila R.</p>
+                <p class="author-role">Cliente desde 2024</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p class="quote">"Os chocolates artesanais são divinos. Comprei para presentear e acabei levando mais para mim. A curadoria é realmente especial."</p>
+                <p class="author">Felipe M.</p>
+                <p class="author-role">Cliente desde 2023</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p class="quote">"O café que experimentei na Vinha Três mudou meu paladar. Agora só quero grãos especiais. Atendimento nota mil, ambiente lindo!"</p>
+                <p class="author">Juliana T.</p>
+                <p class="author-role">Cliente desde 2024</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p class="quote">"Participei de uma degustação guiada e foi uma experiência transformadora. A equipe entende muito e transmite paixão em cada detalhe."</p>
+                <p class="author">Rodrigo A.</p>
+                <p class="author-role">Cliente desde 2024</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p class="quote">"A Vinha Três é um presente para Joinville. Sofisticação sem afetação, produtos incríveis e um espaço que abraça a gente. Recomendo demais."</p>
+                <p class="author">Ana Luiza S.</p>
+                <p class="author-role">Cliente desde 2023</p>
+            </div>
+        </div>
+        <div class="carousel-nav">
+            <button class="carousel-btn" id="carouselPrev" aria-label="Anterior">←</button>
+            <button class="carousel-btn" id="carouselNext" aria-label="Próximo">→</button>
+        </div>
+    </div>
+</section>
+
+<!-- ── Footer ────────────────────── -->
+<footer class="footer" id="contato">
+    <div class="footer-grid">
+        <div class="footer-brand">
+            <h3>Vinha Três</h3>
+            <p>
+                Vinhos Finos, Chocolates Artesanais e Cafés de Especialidade. Uma experiência sensorial única no coração de Joinville — Santa Catarina.
+            </p>
+            <div class="social-links">
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+                </a>
+                <a href="https://wa.me/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="WhatsApp">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21l1.65-3.8a9 9 0 111.8 1.8L3 21z"/><path d="M9 10h.01M15 10h.01M9 14c.7.7 2.3.7 3 0"/></svg>
+                </a>
+            </div>
+        </div>
+        <div>
+            <h4>Links</h4>
+            <ul>
+                <li><a href="#conceito">Conceito</a></li>
+                <li><a href="#curadoria">Curadoria</a></li>
+                <li><a href="#boutique">Boutique</a></li>
+                <li><a href="#depoimentos">Depoimentos</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Contato</h4>
+            <ul>
+                <li><a href="mailto:contato@vinhatres.com.br">contato@vinhatres.com.br</a></li>
+                <li><a href="tel:+5547999999999">(47) 99999-9999</a></li>
+                <li><a href="https://instagram.com" target="_blank" rel="noopener">@vinhatres</a></li>
+            </ul>
+        </div>
+        <div class="footer-hours">
+            <h4>Horários</h4>
+            <p><span class="day">Ter–Sex:</span> 10h às 19h</p>
+            <p><span class="day">Sábado:</span> 10h às 17h</p>
+            <p><span class="day">Dom–Seg:</span> Fechado</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Vinha Três · Joinville, SC · Feito com <span class="gold-heart">♥</span> no Brasil</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
